@@ -1,0 +1,10 @@
+train: merged/train/images
+val: merged/valid/images
+nc: 5
+names:
+- hand_down
+- hand_left
+- hand_right
+- hand_stop
+- hand_up
+test: merged/test/images

@@ -1,0 +1,34 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Dataset zips & generated/backup dataset files
+zips/
+merged/
+temp_extract/
+merged_OLD_broken_backup/
+
+# Training outputs (365+ MB), keeping only the default pre-trained webcam model
+runs/*
+!runs/detect/
+runs/detect/*
+!runs/detect/train10/
+runs/detect/train10/*
+!runs/detect/train10/weights/
+runs/detect/train10/weights/*
+!runs/detect/train10/weights/best.pt
+
+# Unused base weights
+yolo11n.pt
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
